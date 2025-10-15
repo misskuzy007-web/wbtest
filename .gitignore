@@ -1,0 +1,11 @@
+# env & secrets
+.env
+secrets/sa.json
+
+# node / build
+node_modules
+dist
+npm-debug.log*
+pnpm-lock.yaml
+yarn.lock
+.DS_Store

@@ -1,0 +1,14 @@
+# Exclude secrets and local configs from build context
+.env
+secrets/
+
+# Dependencies and OS junk
+node_modules
+.DS_Store
+npm-debug.log*
+yarn.lock
+pnpm-lock.yaml
+
+# Build outputs
+/dist
+

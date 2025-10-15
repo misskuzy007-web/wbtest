@@ -1,0 +1,34 @@
+{
+  "response": {
+    "data": {
+      "warehouseList": [
+        {
+          "warehouseName": "Склад А",
+          "geoName": "Москва",
+          "boxDeliveryBase": "10",
+          "boxDeliveryCoefExpr": "1.2",
+          "boxDeliveryLiter": "0.5",
+          "boxStorageBase": "0.10",
+          "boxStorageCoefExpr": "1.0",
+          "boxStorageLiter": "0.01",
+          "boxDeliveryMarketplaceBase": "8",
+          "boxDeliveryMarketplaceCoefExpr": "1.1",
+          "boxDeliveryMarketplaceLiter": "0.4"
+        },
+        {
+          "warehouseName": "Склад B",
+          "geoName": "Казань",
+          "boxDeliveryBase": "12",
+          "boxDeliveryCoefExpr": "1.5",
+          "boxDeliveryLiter": "0.6",
+          "boxStorageBase": "0.12",
+          "boxStorageCoefExpr": "1.0",
+          "boxStorageLiter": "0.02",
+          "boxDeliveryMarketplaceBase": "9",
+          "boxDeliveryMarketplaceCoefExpr": "1.3",
+          "boxDeliveryMarketplaceLiter": "0.5"
+        }
+      ]
+    }
+  }
+}
